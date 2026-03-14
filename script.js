@@ -33,6 +33,12 @@ document.addEventListener("DOMContentLoaded",()=>{
     return data;
   }
 
+
+// why .json() is awaited?
+// - When you call fetch(url), you get back a Response object that represents the HTTP response.
+// - That response contains the body (the actual data), but it’s not immediately available as a JavaScript object.
+// - .json() is a built‑in method that reads the response body and parses it as JSON.
+
   function displayWeatherData(data){
     console.log(data);
     const{name, main, weather} =data;
